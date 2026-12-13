@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.examen.noticias.view.controller.MainViewController">
+
+    <top>
+        <HBox spacing="8" alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="Sección:"/>
+            <ComboBox fx:id="cmbFiltroSeccion" promptText="Todas" onAction="#onFiltrar"/>
+            <Button text="Quitar filtro" onAction="#onQuitarFiltro"/>
+            <Label text="Ordenar:"/>
+            <ComboBox fx:id="cmbOrden" onAction="#onFiltrar"/>
+            <Label text="Buscar:"/>
+            <TextField fx:id="txtBusqueda" promptText="título o texto" onKeyReleased="#onFiltrar"/>
+            <HBox HBox.hgrow="ALWAYS"/>
+            <Button text="Importar de agencia" onAction="#onImportarAgencia"/>
+        </HBox>
+    </top>
+
+    <center>
+        <SplitPane dividerPositions="0.45">
+            <ListView fx:id="lstNoticias"/>
+            <VBox spacing="8">
+                <padding>
+                    <Insets top="10" right="10" bottom="10" left="10"/>
+                </padding>
+                <Label fx:id="lblTitulo" style="-fx-font-size: 16px; -fx-font-weight: bold;" wrapText="true"/>
+                <TextArea fx:id="txtDetalle" editable="false" wrapText="true" VBox.vgrow="ALWAYS"/>
+                <Button fx:id="btnMarcarLeida" text="Marcar como leída" onAction="#onMarcarLeida" disable="true"/>
+            </VBox>
+        </SplitPane>
+    </center>
+
+    <bottom>
+        <VBox spacing="8">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Separator/>
+            <Label text="Nueva noticia" style="-fx-font-weight: bold;"/>
+            <HBox spacing="8" alignment="CENTER_LEFT">
+                <TextField fx:id="txtNuevoTitulo" promptText="Título" HBox.hgrow="ALWAYS"/>
+                <ComboBox fx:id="cmbNuevaSeccion" promptText="Sección"/>
+            </HBox>
+            <TextArea fx:id="txtNuevoTexto" promptText="Texto (mínimo 20 caracteres)" wrapText="true" prefRowCount="3"/>
+            <HBox spacing="8" alignment="CENTER_LEFT">
+                <Button text="Añadir noticia" onAction="#onAgregarNoticia"/>
+                <HBox HBox.hgrow="ALWAYS"/>
+                <Label text="Exportar como:"/>
+                <ComboBox fx:id="cmbFormato"/>
+                <Button text="Exportar" onAction="#onExportar"/>
+            </HBox>
+            <Separator/>
+            <HBox spacing="20">
+                <Label fx:id="lblEstadisticas"/>
+                <Label fx:id="lblMensaje" style="-fx-text-fill: #1a5fb4;"/>
+            </HBox>
+        </VBox>
+    </bottom>
+</BorderPane>

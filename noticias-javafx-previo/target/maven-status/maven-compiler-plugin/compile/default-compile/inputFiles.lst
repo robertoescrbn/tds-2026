@@ -1,0 +1,14 @@
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/model/FuenteNoticias.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/view/controller/MainViewController.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/exportacion/ExportadorCsv.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/externo/NoticiaAgencia.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/module-info.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/DatosDemo.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/model/Noticia.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/App.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/exportacion/ExportadorTxt.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/model/Seccion.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/externo/AgenciaNoticiasExterna.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/persistencia/NoticiaRepositoryMemoria.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/controller/ControladorNoticias.java
+/Users/fcojavierbermudezruiz/UMU/TDS/Curso-26-27/examen/enero/noticias-javafx/src/main/java/com/examen/noticias/persistencia/NoticiaRepository.java
